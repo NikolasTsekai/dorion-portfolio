@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5, viewport-fit=cover">
+  <title>DEGITALDEVS | Web Solutions To Grow Your Brand</title>
+  <meta name="description" content="At DEGITALDEVS, We specialize in crafting high-quality, SEO-optimized custom web solutions designed to elevate and grow your brand.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       HEADER
+  ============================================================ -->
+  <header id="header">
+    <div class="header-inner">
+      <a href="#" class="logo-link">
+        <img src="assets/images/logo.png" alt="DEGITALDEVS" class="logo">
+      </a>
+      <nav class="nav-desktop">
+        <a href="#">HOME</a>
+        <a href="#works">OUR WORKS</a>
+        <a href="#contact">CONTACT US</a>
+        <a href="#about">ABOUT US</a>
+      </nav>
+      <div class="hamburger" id="hamburger" aria-label="Toggle menu" role="button" tabindex="0">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+    <!-- Fullscreen mobile menu -->
+    <nav class="fullscreen-menu" id="fullscreenMenu">
+      <button class="menu-close" id="menuClose" aria-label="Close menu">&#10005;</button>
+      <ul>
+        <li><a href="#" onclick="closeMenu()">HOME</a></li>
+        <li><a href="#works" onclick="closeMenu()">OUR WORKS</a></li>
+        <li><a href="#contact" onclick="closeMenu()">CONTACT US</a></li>
+        <li><a href="#about" onclick="closeMenu()">ABOUT US</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section class="hero" id="home">
+    <div class="hero-left fade-in">
+      <div class="hero-divider"></div>
+      <div class="hero-heading">
+        <h1>This Is the Portfolio Of DEGITALDEVS, A Web</h1>
+        <h1>Development Agency Focused On Results</h1>
+      </div>
+      <a href="#works" class="btn">
+        <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M190.5 66.9l22.2-22.2c9.4-9.4 24.6-9.4 33.9 0L441 239c9.4 9.4 9.4 24.6 0 33.9L246.6 467.3c-9.4 9.4-24.6 9.4-33.9 0l-22.2-22.2c-9.5-9.5-9.3-25 .4-34.3L311.4 296H24c-13.3 0-24-10.7-24-24v-32c0-13.3 10.7-24 24-24h287.4L190.9 101.2c-9.8-9.3-10-24.8-.4-34.3z"/></svg>
+        OUR WORKS
+      </a>
+      <div class="hero-image-wrapper">
+        <img src="assets/images/hero-img.png" alt="DEGITALDEVS Team" class="hero-img">
+      </div>
+    </div>
+
+    <div class="hero-right fade-in delay-300">
+      <div class="hero-tagline">
+        <h2>trusted</h2>
+        <h2>by worldwide</h2>
+        <p>Sleek, modern websites that<br>elevate brands and drive results</p>
+        <a href="#contact" class="btn btn-outline">
+          <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M190.5 66.9l22.2-22.2c9.4-9.4 24.6-9.4 33.9 0L441 239c9.4 9.4 9.4 24.6 0 33.9L246.6 467.3c-9.4 9.4-24.6 9.4-33.9 0l-22.2-22.2c-9.5-9.5-9.3-25 .4-34.3L311.4 296H24c-13.3 0-24-10.7-24-24v-32c0-13.3 10.7-24 24-24h287.4L190.9 101.2c-9.8-9.3-10-24.8-.4-34.3z"/></svg>
+          let's work
+        </a>
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/company/degitaldevs/" target="_blank" aria-label="LinkedIn">
+            <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg>
+          </a>
+          <a href="https://x.com/degitaldevs" target="_blank" aria-label="X/Twitter">
+            <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/degital.devs" target="_blank" aria-label="Instagram">
+            <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg>
+          </a>
+          <a href="mailto:contact@degitaldevs.com" aria-label="Email">
+            <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M464 64H48C21.49 64 0 85.49 0 112v288c0 26.51 21.49 48 48 48h416c26.51 0 48-21.49 48-48V112c0-26.51-21.49-48-48-48zm0 48v40.805c-22.422 18.259-58.168 46.651-134.587 106.49-16.841 13.247-50.201 45.072-73.413 44.701-23.208.375-56.579-31.459-73.413-44.701C106.18 199.465 70.425 171.067 48 152.805V112h416zM48 400V214.398c22.914 18.251 55.409 43.862 104.938 82.646 21.857 17.205 60.134 55.186 103.062 54.955 42.717.231 80.509-37.199 103.053-54.947 49.528-38.783 82.032-64.401 104.947-82.653V400H48z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-map">
+        <img src="assets/images/worldmap.png" alt="Worldwide clients" class="worldmap-img">
+        <p class="map-label">Design &amp; dev<br>2025</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TECH MARQUEE
+  ============================================================ -->
+  <section class="marquee-section">
+    <div class="marquee-track">
+      <div class="marquee-inner">
+        <img src="assets/images/logo-elementor.png" alt="Elementor">
+        <img src="assets/images/logo-vscode.png" alt="VS Code">
+        <img src="assets/images/logo-html.png" alt="HTML">
+        <img src="assets/images/logo-shopify.png" alt="Shopify">
+        <img src="assets/images/logo-wordpress.png" alt="WordPress">
+        <img src="assets/images/logo-woo.png" alt="WooCommerce">
+        <!-- duplicate for seamless loop -->
+        <img src="assets/images/logo-elementor.png" alt="Elementor">
+        <img src="assets/images/logo-vscode.png" alt="VS Code">
+        <img src="assets/images/logo-html.png" alt="HTML">
+        <img src="assets/images/logo-shopify.png" alt="Shopify">
+        <img src="assets/images/logo-wordpress.png" alt="WordPress">
+        <img src="assets/images/logo-woo.png" alt="WooCommerce">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       WORKS / PORTFOLIO
+  ============================================================ -->
+  <section class="works" id="works">
+    <div class="section-label fade-in">our works</div>
+    <div class="works-grid">
+
+      <div class="work-item fade-in">
+        <div class="work-image">
+          <img src="assets/images/project-aclama.png" alt="Aclama Jewelers" class="work-img-scroll">
+        </div>
+        <div class="work-info">
+          <p class="work-title">ACLAMA JEWELERS</p>
+          <p class="work-desc">Luxury jewelry e-commerce website showcasing elegant pieces with refined, timeless look.</p>
+          <a href="https://aclamajewelers.com/" target="_blank" class="btn">
+            <svg viewBox="0 0 448 512"><path d="M190.5 66.9l22.2-22.2c9.4-9.4 24.6-9.4 33.9 0L441 239c9.4 9.4 9.4 24.6 0 33.9L246.6 467.3c-9.4 9.4-24.6 9.4-33.9 0l-22.2-22.2c-9.5-9.5-9.3-25 .4-34.3L311.4 296H24c-13.3 0-24-10.7-24-24v-32c0-13.3 10.7-24 24-24h287.4L190.9 101.2c-9.8-9.3-10-24.8-.4-34.3z"/></svg>
+            Visit Aclama Jewelers
+          </a>
+        </div>
+      </div>
+
+      <div class="work-item fade-in">
+        <div class="work-image">
+          <img src="assets/images/project-rae.png" alt="RAE" class="work-img-scroll">
+        </div>
+        <div class="work-info">
+          <p class="work-title">RAE</p>
+          <p class="work-desc">Clothing e-commerce website presenting minimalist fashion, key pieces, and designs.</p>
+          <a href="https://rae-demo.degitaldevs.com/" target="_blank" class="btn">
+            <svg viewBox="0 0 448 512"><path d="M190.5 66.9l22.2-22.2c9.4-9.4 24.6-9.4 33.9 0L441 239c9.4 9.4 9.4 24.6 0 33.9L246.6 467.3c-9.4 9.4-24.6 9.4-33.9 0l-22.2-22.2c-9.5-9.5-9.3-25 .4-34.3L311.4 296H24c-13.3 0-24-10.7-24-24v-32c0-13.3 10.7-24 24-24h287.4L190.9 101.2c-9.8-9.3-10-24.8-.4-34.3z"/></svg>
+            Visit RAE
+          </a>
+        </div>
+      </div>
+
+      <div class="work-item fade-in">
+        <div class="work-image">
+          <img src="assets/images/project-reid.png" alt="Reid Seddon" class="work-img-scroll">
+        </div>
+        <div class="work-info">
+          <p class="work-title">Reid Seddon</p>
+          <p class="work-desc">Coaching portfolio website offering expert guidance, helpful programs, and real growth.</p>
+          <a href="https://reid-seddon.degitaldevs.com/" target="_blank" class="btn">
+            <svg viewBox="0 0 448 512"><path d="M190.5 66.9l22.2-22.2c9.4-9.4 24.6-9.4 33.9 0L441 239c9.4 9.4 9.4 24.6 0 33.9L246.6 467.3c-9.4 9.4-24.6 9.4-33.9 0l-22.2-22.2c-9.5-9.5-9.3-25 .4-34.3L311.4 296H24c-13.3 0-24-10.7-24-24v-32c0-13.3 10.7-24 24-24h287.4L190.9 101.2c-9.8-9.3-10-24.8-.4-34.3z"/></svg>
+            Visit Reid Seddon
+          </a>
+        </div>
+      </div>
+
+      <div class="work-item fade-in">
+        <div class="work-image">
+          <img src="assets/images/project-stadiumfits.png" alt="STADIUMFITS" class="work-img-scroll">
+        </div>
+        <div class="work-info">
+          <p class="work-title">STADIUMFITS</p>
+          <p class="work-desc">Football Jersey e-commerce store offering authentic kits, custom printing, and seasonal drops.</p>
+          <a href="https://stadiumfits-demo.degitaldevs.com/" target="_blank" class="btn">
+            <svg viewBox="0 0 448 512"><path d="M190.5 66.9l22.2-22.2c9.4-9.4 24.6-9.4 33.9 0L441 239c9.4 9.4 9.4 24.6 0 33.9L246.6 467.3c-9.4 9.4-24.6 9.4-33.9 0l-22.2-22.2c-9.5-9.5-9.3-25 .4-34.3L311.4 296H24c-13.3 0-24-10.7-24-24v-32c0-13.3 10.7-24 24-24h287.4L190.9 101.2c-9.8-9.3-10-24.8-.4-34.3z"/></svg>
+            Visit StadiumFits
+          </a>
+        </div>
+      </div>
+
+      <div class="work-item fade-in">
+        <div class="work-image">
+          <img src="assets/images/project-kickoffs.png" alt="KICKOFFS" class="work-img-scroll">
+        </div>
+        <div class="work-info">
+          <p class="work-title">KICKOFFS</p>
+          <p class="work-desc">Football e-commerce Jersey store offering team kits, seasonal updates, and bold style.</p>
+          <a href="https://kickoffs-demo.degitaldevs.com/" target="_blank" class="btn">
+            <svg viewBox="0 0 448 512"><path d="M190.5 66.9l22.2-22.2c9.4-9.4 24.6-9.4 33.9 0L441 239c9.4 9.4 9.4 24.6 0 33.9L246.6 467.3c-9.4 9.4-24.6 9.4-33.9 0l-22.2-22.2c-9.5-9.5-9.3-25 .4-34.3L311.4 296H24c-13.3 0-24-10.7-24-24v-32c0-13.3 10.7-24 24-24h287.4L190.9 101.2c-9.8-9.3-10-24.8-.4-34.3z"/></svg>
+            Visit Kickoffs
+          </a>
+        </div>
+      </div>
+
+      <div class="work-item fade-in">
+        <div class="work-image">
+          <img src="assets/images/project-royalgem.png" alt="Royal Gems" class="work-img-scroll">
+        </div>
+        <div class="work-info">
+          <p class="work-title">ROYAL GEMS</p>
+          <p class="work-desc">Gem portfolio website presenting rare stones with clean visuals and refined style.</p>
+          <a href="https://royalgem.lk/" target="_blank" class="btn">
+            <svg viewBox="0 0 448 512"><path d="M190.5 66.9l22.2-22.2c9.4-9.4 24.6-9.4 33.9 0L441 239c9.4 9.4 9.4 24.6 0 33.9L246.6 467.3c-9.4 9.4-24.6 9.4-33.9 0l-22.2-22.2c-9.5-9.5-9.3-25 .4-34.3L311.4 296H24c-13.3 0-24-10.7-24-24v-32c0-13.3 10.7-24 24-24h287.4L190.9 101.2c-9.8-9.3-10-24.8-.4-34.3z"/></svg>
+            Visit Royal Gems
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TESTIMONIALS
+  ============================================================ -->
+  <section class="testimonials">
+    <div class="section-header fade-in">
+      <span class="section-label-sm">testimonials</span>
+      <h2>What our</h2>
+      <h2>clients Say</h2>
+    </div>
+    <div class="testimonial-marquee">
+      <div class="testimonial-track">
+        <img src="assets/images/testimonial-aclama.png" alt="Aclama Feedback">
+        <img src="assets/images/testimonial-inkite.png" alt="Inkite Feedback">
+        <img src="assets/images/testimonial-royalgems.png" alt="Royal Gems Feedback">
+        <img src="assets/images/testimonial-aclama.png" alt="Aclama Feedback">
+        <img src="assets/images/testimonial-inkite.png" alt="Inkite Feedback">
+        <img src="assets/images/testimonial-royalgems.png" alt="Royal Gems Feedback">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FAQ
+  ============================================================ -->
+  <section class="faq" id="faq">
+    <div class="section-header fade-in">
+      <span class="section-label-sm">faq</span>
+      <h2>Common</h2>
+      <h2>Questions</h2>
+    </div>
+    <div class="faq-list fade-in">
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span>How do I schedule a COMPLETELY FREE consultation meeting with Degitaldevs?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>Scheduling your FREE consultation meeting is easy! Simply send us a message to our Email/Instagram/Twitter/LinkedIn at a time that suits you, and we'll handle the rest.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span>Is there a fee for the initial consultation meeting?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>No, the initial consultation meeting is <strong>completely free</strong>. This allows us to understand your needs and ensure we're the perfect fit for your project without any financial commitment.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span>What should I prepare before our consultation meeting?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>To make the most of our consultation, come prepared with your project goals, budget, and timeline. Any reference materials or inspiration will also be beneficial in helping us grasp your vision.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span>How do you ensure the security of my project?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>We implement the latest security measures, including secure payment gateways and data protection protocols, to keep your project safe and secure at all times.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span>Why should I choose Degitaldevs?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>Choose Degitaldevs for our unmatched expertise, unwavering professionalism, and the most supportive team you'll find. We are committed to delivering outstanding results and ensuring a seamless experience throughout your project.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SERVICES
+  ============================================================ -->
+  <section class="services" id="services">
+    <div class="section-header fade-in">
+      <span class="section-label-sm">services</span>
+      <h2>What</h2>
+      <h2>we offer</h2>
+    </div>
+    <div class="services-list fade-in">
+
+      <div class="service-item">
+        <div class="service-number">01.</div>
+        <div class="service-divider"></div>
+        <div class="service-body">
+          <h3>Custom Web Development</h3>
+          <p>Whether you're starting from scratch or need to revamp an existing site, our team creates fully customized, responsive websites that reflect your brand and engage your audience.</p>
+        </div>
+      </div>
+
+      <div class="service-item">
+        <div class="service-number">02.</div>
+        <div class="service-divider"></div>
+        <div class="service-body">
+          <h3>E-Commerce Solutions</h3>
+          <p>Launch a powerful online store with our expert e-commerce development services. We design intuitive, secure platforms that make shopping easy and drive sales for your business.</p>
+        </div>
+      </div>
+
+      <div class="service-item">
+        <div class="service-number">03.</div>
+        <div class="service-divider"></div>
+        <div class="service-body">
+          <h3>SEO &amp; Digital Marketing</h3>
+          <p>Boost your online visibility with our SEO and digital marketing strategies. We ensure your site ranks high in search results and attracts the right traffic to your Website.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       WORKFLOW / TIMELINE
+  ============================================================ -->
+  <section class="workflow" id="workflow">
+    <div class="section-header fade-in">
+      <span class="section-label-sm">workflow</span>
+      <h2>The Road</h2>
+      <h2>to Results</h2>
+    </div>
+    <div class="timeline fade-in">
+
+      <div class="timeline-item">
+        <div class="timeline-icon">
+          <img src="assets/images/icon-meeting.png" alt="Meeting">
+        </div>
+        <div class="timeline-line"></div>
+        <div class="timeline-content">
+          <h3>Meeting &amp; Consultation</h3>
+          <p>We begin by meeting with you to discuss your goals, needs, and vision. This consultation allows us to understand your project thoroughly and tailor our approach to your unique requirements.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-icon">
+          <img src="assets/images/icon-developing.png" alt="Development">
+        </div>
+        <div class="timeline-line"></div>
+        <div class="timeline-content">
+          <h3>Strategic Planning &amp; Development</h3>
+          <p>After understanding your vision, we create a detailed strategy and start the design and development process. Our team crafts a custom solution that aligns with your objectives and ensures a seamless, user-friendly experience.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-icon">
+          <img src="assets/images/icon-revisions.png" alt="Review">
+        </div>
+        <div class="timeline-line"></div>
+        <div class="timeline-content">
+          <h3>Review &amp; Refinement</h3>
+          <p>We collaborate with you to review the progress, gather feedback, and make necessary adjustments, ensuring the final product meets your expectations.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-icon">
+          <img src="assets/images/icon-delivery.png" alt="Delivery">
+        </div>
+        <div class="timeline-content">
+          <h3>Handover &amp; Support</h3>
+          <p>Once your project is complete, we hand it over with full documentation and provide ongoing support to ensure everything runs smoothly after launch.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT / CTA
+  ============================================================ -->
+  <section class="contact" id="contact">
+    <div class="contact-inner fade-in">
+      <div class="contact-brand">DEGITALDEVS</div>
+      <div class="contact-sub">Design + Develop</div>
+      <div class="contact-tag">Creative Studio</div>
+      <p class="contact-cta">Let's Work!</p>
+      <a href="mailto:contact@degitaldevs.com" class="btn btn-email">
+        <svg viewBox="0 0 512 512"><path d="M464 64H48C21.49 64 0 85.49 0 112v288c0 26.51 21.49 48 48 48h416c26.51 0 48-21.49 48-48V112c0-26.51-21.49-48-48-48zm0 48v40.805c-22.422 18.259-58.168 46.651-134.587 106.49-16.841 13.247-50.201 45.072-73.413 44.701-23.208.375-56.579-31.459-73.413-44.701C106.18 199.465 70.425 171.067 48 152.805V112h416zM48 400V214.398c22.914 18.251 55.409 43.862 104.938 82.646 21.857 17.205 60.134 55.186 103.062 54.955 42.717.231 80.509-37.199 103.053-54.947 49.528-38.783 82.032-64.401 104.947-82.653V400H48z"/></svg>
+        contact@degitaldevs.com
+      </a>
+      <div class="contact-social">
+        <a href="https://www.linkedin.com/company/degitaldevs/" target="_blank" aria-label="LinkedIn">
+          <svg viewBox="0 0 448 512"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg>
+        </a>
+        <a href="https://x.com/degitaldevs" target="_blank" aria-label="X/Twitter">
+          <svg viewBox="0 0 512 512"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/degital.devs" target="_blank" aria-label="Instagram">
+          <svg viewBox="0 0 448 512"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-nav">
+        <a href="#">Home</a>
+        <a href="#works">Our Works</a>
+        <a href="#contact">Contact Us</a>
+        <a href="#about">About Us</a>
+      </div>
+      <p class="footer-copy">©2025 – Degitaldevs</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
